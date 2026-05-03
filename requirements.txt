@@ -1,0 +1,12 @@
+# Colab already ships torch / numpy / scipy / scikit-learn / h5py.
+# This file documents the versions the notebook was last validated against
+# and lists the few packages installed at runtime by §0.
+
+torch>=2.0
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.2
+h5py>=3.8
+matplotlib>=3.7
+seaborn>=0.12
+kagglehub>=0.2

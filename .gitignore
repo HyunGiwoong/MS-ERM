@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Virtual envs
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Local artifacts (model checkpoints, figures, logs, run dirs)
+runs/
+save/
+ckpt_*/
+best_*/
+data_result/
+figures/
+export/
+*.pt
+*.pth
+*.tmp
+progress.json
+*.log
+
+# DEAP raw data (do NOT commit — distributed under separate EULA)
+data/
+DEAP_preprocessed/
+DE_*.mat
+sub*.hdf
+*.dat
+
+# Kaggle / Drive credentials
+kaggle.json
+.kaggle/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
